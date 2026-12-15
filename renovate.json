@@ -27,10 +27,12 @@
     },
     {
       "matchManagers": ["github-actions"],
-      "excludePackageNames": ["/^github\\/codeql-action/"],
       "matchUpdateTypes": ["minor", "patch"],
       "automerge": false,
-      "description": "This repo has no npm/pip dependency files. Never automerged: these actions run with the workflow token, so every update is reviewed by hand."
+      "description": "This repo has no npm/pip dependency files. Never automerged: these actions run with the workflow token, so every update is reviewed by hand.",
+      "matchPackageNames": [
+        "!/^github\\/codeql-action/"
+      ]
     }
   ]
 }
